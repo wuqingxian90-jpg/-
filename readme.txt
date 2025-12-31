@@ -1,0 +1,1 @@
+由于一些尚未搞清楚为什么的原因，使用eclipse导入war文件的时候可能会出现src包文件夹中的包丢失的情况，可以在eclipse创建pack包，之后将下载的类导入即可。之后打开http://localhost:8080/library/bookList就可以进行页面的访问。
